@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grupo de los Originales</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #050b1f, #000);
+    color: white;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+nav h1 {
+    color: #00eaff;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 60px;
+    text-shadow: 0 0 10px #ff6b6b, 0 0 20px #ff6b6b;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 15px;
+    color: #ccc;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #ff6b6b;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff3b3b;
+}
+
+/* FRASES */
+.lema {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #00eaff;
+}
+
+.sublema {
+    margin-top: 5px;
+    color: #ccc;
+}
+
+/* INFO SECTION */
+.info {
+    padding: 60px 20px;
+    text-align: center;
+    background: #0a0f25;
+}
+
+.info h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.info p {
+    font-size: 18px;
+    color: #ccc;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* CARDS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #0d132c;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0,255,255,0.1);
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0,255,255,0.5);
+    animation: rgbFlow 2s infinite linear;
+}
+
+/* COLORES */
+.zyro { border-left: 5px solid gold; border-right: 5px solid #00eaff; }
+.tony { border-left: 5px solid #8B4513; border-right: 5px solid white; }
+.mota { border-left: 5px solid red; border-right: 5px solid red; }
+.nachito { border-left: 5px solid purple; border-right: 5px solid violet; }
+
+/* RGB */
+@keyframes rgbFlow {
+    0% { border-color: red; }
+    25% { border-color: yellow; }
+    50% { border-color: lime; }
+    75% { border-color: cyan; }
+    100% { border-color: magenta; }
+}
+
+.random {
+    border-left: 5px solid red;
+    border-right: 5px solid red;
+    animation: rgbFlow 2s infinite linear;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>🔥 ORIGINALES</h1>
+    <div>
+        <a href="#">Inicio</a>
+        <a href="#info">Info</a>
+        <a href="#squad">Squad</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h2>🔥 EL GRUPO DE LOS ORIGINALES 🔥</h2>
+
+    <p>Somos las personas más divertidas de YouTube (eso creo 😎)</p>
+    <p>¡De cada modalidad! 🎮🔥</p>
+
+    <p class="lema">⚡ WE ARE DASHERS ⚡</p>
+
+    <p class="sublema">WE ARE ORIGINALS</p>
+    <p class="sublema">SIN LÍMITES, SIN REGLAS</p>
+    <p class="sublema">DE TODO, PARA TODOS</p>
+
+    <a href="#squad" class="btn">🚀 Conoce la Squad</a>
+</section>
+
+<section class="info" id="info">
+    <h2>¿Por qué vernos? 🤔</h2>
+    <p>
+        Nosotros somos mejores amigos de YouTube, subimos cosas diferentes
+        y por eso creamos esto.
+    </p>
+
+    <h2 style="margin-top:40px;">¿Quiénes somos? 😎</h2>
+    <p>
+        Un grupo de creadores con estilos únicos, donde cada uno aporta algo distinto,
+        haciendo que siempre haya contenido divertido para todos.
+    </p>
+</section>
+
+<section class="section" id="squad">
+    <h2>Nuestro Squad</h2>
+
+    <div class="cards">
+
+        <div class="card zyro">
+            <h3>ZyroJuega</h3>
+            <p>Fundador del grupo 👑</p>
+            <a href="https://www.youtube.com/@ZyroJuega" target="_blank">Ver canal</a>
+        </div>
+
+        <div class="card tony">
+            <h3>TonyElTocinito</h3>
+            <p>¡El mejor tocino! 🐷🔥</p>
+            <a href="https://www.youtube.com/@ElTocinito-t8x" target="_blank">Ver canal</a>
+        </div>
+
+        <div class="card mota">
+            <h3>Mota</h3>
+            <p>Te va a sacar muchas sonrisas (XD) 😂</p>
+            <a href="https://www.youtube.com/@Mostasdavad" target="_blank">Ver canal</a>
+        </div>
+
+        <div class="card random">
+            <h3>RandomYT</h3>
+            <p>Lo MÁS random del grupo! 🎮🔥</p>
+            <a href="https://www.youtube.com/@RandomYT-x2o" target="_blank">Ver canal</a>
+        </div>
+
+        <div class="card nachito">
+            <h3>NachitoJuega</h3>
+            <p>Puro Brainrot 🧠💥</p>
+            <a href="https://www.youtube.com/@nachitojuegaaaaaaaaa" target="_blank">Ver canal</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Grupo de los Originales</p>
+</footer>
+
+</body>
+</html>
